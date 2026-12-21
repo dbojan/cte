@@ -17,7 +17,8 @@ features:
 - regex support for search and replace
 - use F2 to add timestamp like this: 2026-07-25-20-17-04
 - encodings and line endings support
-- fixed detached window colors
+- spellcheck (en_us)
+- md editor/preview (off by default)
 
 
 ## changes
