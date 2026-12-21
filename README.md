@@ -1,6 +1,6 @@
 # cte - clean text editor for linux
 
-2026-10-16-09-16-28
+2026-12-21-09-06-00
 
 cte - clean text editor for xfce and the like envinronment, created using python + gtk3
 
@@ -21,6 +21,11 @@ features:
 
 
 ## changes
+2026-12-21-09-06-00
+- md preview (with bottom 10% as text for edit), off by default for md / markdown files, enable it by SWITCH_OPEN_MD_FILES_AS = "editor" or "preview" in main_window.py), shortcut ctrl m. Remembers if file was in preview/editor on exit
+- md editor 
+- spellcheck english us, downloaded from https://sourceforge.net/projects/wordlist/files/speller/
+
 
 2026-10-16-09-16-28
 - prefilled save as/save as copy filename
